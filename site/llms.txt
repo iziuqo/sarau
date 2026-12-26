@@ -1,0 +1,17 @@
+# sarau
+
+> A free, open-source music plugin for Claude. You describe a moment in plain words, Claude picks songs that fit, and you get one link that plays them back to back in YouTube's official embedded player.
+
+- Price: free, MIT licence. No account, key or paid plan needed for sarau. Works on Claude's free plan.
+- Without installing: type a moment at https://sarau.izaias.xyz/ and your own Claude opens with the request filled in.
+- Claude app: Plugins page > Add > Add marketplace > `iziuqo/sarau`
+- Claude Code: `/plugin install sarau --marketplace iziuqo/sarau`, then ask for music or type `/sarau:play`
+- Limits: YouTube's own ads play as usual. Personal listening only. No offline or locked-phone playback.
+- Made by Izaias Cavalcanti, https://izaias.xyz
+
+## Pages
+
+- [Home](https://sarau.izaias.xyz/): what it does, how to install, common questions
+- [Player](https://sarau.izaias.xyz/play): starter mixes to play now
+- [Privacy](https://sarau.izaias.xyz/privacy): no accounts, analytics or cookies from sarau
+- [Source code](https://github.com/iziuqo/sarau): the plugin, player and website

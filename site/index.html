@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sarau: a free music plugin for Claude</title>
+<meta name="description" content="Describe the moment and Claude picks songs that fit, then gives you one link that plays them back to back. Free, open source, and works on Claude’s free plan.">
+<link rel="canonical" href="https://sarau.izaias.xyz/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="sarau">
+<meta property="og:title" content="sarau: a free music plugin for Claude">
+<meta property="og:description" content="Describe the moment and Claude picks songs that fit, then gives you one link that plays them back to back. Free, open source, and works on Claude’s free plan.">
+<meta property="og:url" content="https://sarau.izaias.xyz/">
+<meta property="og:image" content="https://sarau.izaias.xyz/assets/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="sarau. Say the moment. Hear the music.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#071a2b">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<link rel="preload" href="/assets/fonts/funnel-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/base.css">
+<link rel="stylesheet" href="/assets/home.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "sarau", "alternateName": "sarau music plugin for Claude", "url": "https://sarau.izaias.xyz/", "description": "Free music plugin for Claude. Describe a moment and get one link that plays songs to fit it, back to back.", "applicationCategory": "MultimediaApplication", "operatingSystem": "Web, Claude, Claude Code", "softwareVersion": "1.0.0", "license": "https://opensource.org/license/mit", "sameAs": ["https://github.com/iziuqo/sarau"], "author": {"@type": "Person", "name": "Izaias Cavalcanti", "url": "https://izaias.xyz"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is sarau?", "acceptedAnswer": {"@type": "Answer", "text": "sarau is a free, open-source music plugin for Claude. You describe a moment in plain words, Claude picks songs that fit, and you get one link that plays them back to back in YouTube’s official embedded player."}}, {"@type": "Question", "name": "Does sarau work on the free Claude plan?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Type your moment on this page and your own Claude opens with the request filled in, on any plan, with nothing to install. Claude’s free plan has a limit on how many messages you can send, and each mix uses some of it."}}, {"@type": "Question", "name": "Is sarau a free alternative to Spotify or YouTube Music?", "acceptedAnswer": {"@type": "Answer", "text": "For some moments, yes. sarau is good at turning a situation into a playlist and changing it as you talk. It does not have offline downloads, a library or background play on a locked phone, so it does not replace those apps for everything."}}, {"@type": "Question", "name": "Are there ads?", "acceptedAnswer": {"@type": "Answer", "text": "sarau adds none. The songs play through YouTube, so YouTube may show its own ads, and sarau does not block or skip them."}}, {"@type": "Question", "name": "Which browsers and devices does it work on?", "acceptedAnswer": {"@type": "Answer", "text": "The player is a normal web page, so it works in Chrome, Brave, Safari, Firefox and Edge, on computers and phones. On a phone, keep the page open: most phones pause embedded videos in the background."}}, {"@type": "Question", "name": "How does sarau keep songs suitable for children?", "acceptedAnswer": {"@type": "Answer", "text": "Say that children are listening and Claude leaves out songs it knows have explicit content. It judges from what it knows about each song, so take a quick look at the list if it matters."}}, {"@type": "Question", "name": "What does sarau know about me?", "acceptedAnswer": {"@type": "Answer", "text": "Nothing. There is no account, no analytics and no cookie from sarau. The mix is stored in the link itself, in a part that browsers do not send to the website. Claude and YouTube have their own privacy policies."}}, {"@type": "Question", "name": "Can I play sarau in my shop or bar?", "acceptedAnswer": {"@type": "Answer", "text": "No. YouTube allows personal, non-commercial listening only. A business needs a licensed music service."}}, {"@type": "Question", "name": "What does sarau mean?", "acceptedAnswer": {"@type": "Answer", "text": "In Brazil, a sarau is an evening gathering where a host brings people together around music, poetry and conversation. Say sa-ROW, to rhyme with “now”."}}]}]</script>
+<script type="module" src="/assets/home.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="hero sky">
+<header class="page top">
+<a class="logo" href="/" aria-label="sarau, home"><svg class="roda" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="15" pathLength="8" stroke-width="7"/></svg>sarau</a>
+<nav aria-label="Main"><a href="#how">How it works</a><a href="#install">Install</a><a href="/play">Player</a></nav>
+</header>
+<main id="main" class="page hero-body">
+<h1><span>Say the moment.</span> <span>Hear the music.</span></h1>
+<p class="lead">Describe what’s going on. Your own Claude picks songs that fit and gives you one link that plays them back to back.</p>
+<form class="composer">
+<label class="visually-hidden" for="moment">Describe the moment</label>
+<div class="composer-box">
+<input id="moment" name="moment" autocomplete="off" maxlength="400" placeholder="Pool party, lots of kids, it’s hot…">
+<button class="button">Make my mix</button>
+</div>
+<p class="composer-note" role="status">Opens Claude with your request filled in. Works on the free plan.</p>
+</form>
+<div class="moods" role="group" aria-label="Example moments">
+<button class="mood" type="button" aria-pressed="true">Night coding</button>
+<button class="mood" type="button" aria-pressed="false">Pool party</button>
+<button class="mood" type="button" aria-pressed="false">Slow Sunday</button>
+</div>
+</main>
+<svg class="roda" viewBox="0 0 1000 1000" aria-hidden="true">
+<circle cx="500" cy="500" r="470" pathLength="72" stroke-width="7" style="--t:240s"/>
+<circle cx="500" cy="500" r="405" pathLength="60" stroke-width="8.5" style="--t:200s"/>
+<circle cx="500" cy="500" r="340" pathLength="48" stroke-width="10" style="--t:170s"/>
+<circle cx="500" cy="500" r="275" pathLength="36" stroke-width="12" style="--t:140s"/>
+<circle cx="500" cy="500" r="210" pathLength="24" stroke-width="15" style="--t:110s"/>
+<circle cx="500" cy="500" r="145" pathLength="14" stroke-width="19" style="--t:90s"/>
+</svg>
+</div>
+
+<section class="page section" aria-labelledby="mix-name">
+<div class="mix">
+<div>
+<h2 id="mix-name">Night coding</h2>
+<blockquote id="mix-prompt">“I’m coding tonight. Mellow classic rock, nothing sleepy.”</blockquote>
+<a class="button" id="mix-link" href="/play">Play this mix</a>
+</div>
+<ol class="songs" id="mix-songs"></ol>
+</div>
+</section>
+
+<section class="page section" id="how">
+<div class="talk">
+<div>
+<h2>Not this one? Just say so.</h2>
+<p class="section-intro">A good host reads the room. Tell Claude what landed and what missed, and it rebuilds the mix around that. In the player, mark songs as you listen and send the whole note back to Claude in one press.</p>
+</div>
+<ol class="chat" aria-label="Example conversation">
+<li class="you">Pool party. Families, lots of kids. Songs most people will like.</li>
+<li class="claude">Play <b>Pool party</b>. Bright and easy: O Sol, September, Three Little Birds.</li>
+<li class="you">I prefer more recent ones. And some the kids can sing.</li>
+<li class="claude">Play <b>Pool party, take two</b>. Newer hits, plus film songs they know by heart.</li>
+</ol>
+</div>
+</section>
+
+<section class="page section" id="install">
+<h2>Three ways in, all free</h2>
+<p class="section-intro">Start here with nothing to install. Add the plugin when you want to ask for music in any Claude chat.</p>
+<div class="ways">
+<div class="way">
+<h3>On this page</h3>
+<p>Type the moment, press the button, then press send in Claude. Any plan, any browser.</p>
+<a class="button" href="#moment">Describe a moment</a>
+</div>
+<div class="way">
+<h3>In the Claude app</h3>
+<ol>
+<li>Open <a href="https://claude.ai/customize/plugins">your Plugins page</a>.</li>
+<li>Choose <b>Add</b>, then <b>Add marketplace</b>.</li>
+<li>Enter the address below and add sarau.</li>
+</ol>
+<div class="command"><code>iziuqo/sarau</code><button type="button" data-copy="iziuqo/sarau">Copy</button></div>
+</div>
+<div class="way">
+<h3>In Claude Code</h3>
+<p>Run this in a session, then ask for music or type <code>/sarau:play</code>.</p>
+<div class="command"><code>/plugin install sarau --marketplace iziuqo/sarau</code><button type="button" data-copy="/plugin install sarau --marketplace iziuqo/sarau">Copy</button></div>
+</div>
+</div>
+</section>
+
+<section class="page section" id="questions">
+<h2>Straight answers</h2>
+<div class="faq">
+<details open><summary><h3>What is sarau?</h3></summary><p>sarau is a free, open-source music plugin for Claude. You describe a moment in plain words, Claude picks songs that fit, and you get one link that plays them back to back in YouTube’s official embedded player.</p></details>
+<details><summary><h3>Does sarau work on the free Claude plan?</h3></summary><p>Yes. Type your moment on this page and your own Claude opens with the request filled in, on any plan, with nothing to install. Claude’s free plan has a limit on how many messages you can send, and each mix uses some of it.</p></details>
+<details><summary><h3>Is sarau a free alternative to Spotify or YouTube Music?</h3></summary><p>For some moments, yes. sarau is good at turning a situation into a playlist and changing it as you talk. It does not have offline downloads, a library or background play on a locked phone, so it does not replace those apps for everything.</p></details>
+<details><summary><h3>Are there ads?</h3></summary><p>sarau adds none. The songs play through YouTube, so YouTube may show its own ads, and sarau does not block or skip them.</p></details>
+<details><summary><h3>Which browsers and devices does it work on?</h3></summary><p>The player is a normal web page, so it works in Chrome, Brave, Safari, Firefox and Edge, on computers and phones. On a phone, keep the page open: most phones pause embedded videos in the background.</p></details>
+<details><summary><h3>How does sarau keep songs suitable for children?</h3></summary><p>Say that children are listening and Claude leaves out songs it knows have explicit content. It judges from what it knows about each song, so take a quick look at the list if it matters.</p></details>
+<details><summary><h3>What does sarau know about me?</h3></summary><p>Nothing. There is no account, no analytics and no cookie from sarau. The mix is stored in the link itself, in a part that browsers do not send to the website. Claude and YouTube have their own privacy policies.</p></details>
+<details><summary><h3>Can I play sarau in my shop or bar?</h3></summary><p>No. YouTube allows personal, non-commercial listening only. A business needs a licensed music service.</p></details>
+<details><summary><h3>What does sarau mean?</h3></summary><p>In Brazil, a sarau is an evening gathering where a host brings people together around music, poetry and conversation. Say sa-ROW, to rhyme with “now”.</p></details>
+</div>
+</section>
+<footer class="foot">
+<div class="page">
+<p>sarau plays music through the YouTube embedded player. By using it you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Independent project, not affiliated with Anthropic or YouTube.</p>
+<ul>
+<li><a href="/privacy">Privacy</a></li>
+<li><a href="https://github.com/iziuqo/sarau">GitHub</a></li>
+<li><a href="https://github.com/iziuqo/sarau/issues">Get help</a></li>
+<li><a href="https://izaias.xyz">By Izaias Cavalcanti</a></li>
+</ul>
+</div>
+</footer>
+</body>
+</html>

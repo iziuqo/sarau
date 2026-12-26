@@ -1,0 +1,12 @@
+{
+  "name": "izaias",
+  "description": "Claude plugins by Izaias Cavalcanti",
+  "owner": { "name": "Izaias Cavalcanti", "url": "https://izaias.xyz" },
+  "plugins": [
+    {
+      "name": "sarau",
+      "source": "./plugin",
+      "description": "Describe the moment and get a link that plays songs to fit it, back to back."
+    }
+  ]
+}

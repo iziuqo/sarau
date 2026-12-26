@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sarau player: your mix, back to back</title>
+<meta name="description" content="Plays a sarau mix song after song in YouTube’s official embedded player. Mark what you like and send it back to Claude to change the mix.">
+<link rel="canonical" href="https://sarau.izaias.xyz/play">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="sarau">
+<meta property="og:title" content="sarau player: your mix, back to back">
+<meta property="og:description" content="Plays a sarau mix song after song in YouTube’s official embedded player. Mark what you like and send it back to Claude to change the mix.">
+<meta property="og:url" content="https://sarau.izaias.xyz/play">
+<meta property="og:image" content="https://sarau.izaias.xyz/assets/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="sarau. Say the moment. Hear the music.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#071a2b">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<link rel="preload" href="/assets/fonts/funnel-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/base.css">
+<link rel="stylesheet" href="/assets/play.css">
+<script type="module" src="/assets/play.js"></script>
+</head>
+<body class="sky">
+<a class="skip" href="#main">Skip to content</a>
+<header class="page top">
+<a class="logo" href="/" aria-label="sarau, home"><svg class="roda" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="15" pathLength="8" stroke-width="7"/></svg>sarau</a>
+<nav aria-label="Main"><button class="button plain" id="share" type="button" hidden>Share mix</button></nav>
+</header>
+<main id="main" class="page">
+<section id="pick">
+<h1>Pick a moment</h1>
+<p class="lead">Or <a href="/#moment">describe your own</a> and let Claude choose.</p>
+<ul class="shelf" id="shelf"></ul>
+</section>
+<section id="room" hidden>
+<h1 id="mix-name"></h1>
+<div class="room">
+<div class="stage">
+<div class="screen"><div id="player"></div></div>
+<div class="now">
+<div aria-live="polite"><h2 id="title"></h2><p id="artist"></p></div>
+<div class="controls">
+<button id="previous" type="button" aria-label="Previous song"><svg viewBox="0 0 24 24"><path d="M6 5h2.5v14H6zM20 5v14L9.5 12z"/></svg></button>
+<button id="toggle" type="button" aria-label="Play"><svg viewBox="0 0 24 24"><path class="icon-play" d="M7 4.5v15L20 12z"/><path class="icon-pause" d="M6.5 5h4v14h-4zM13.5 5h4v14h-4z"/></svg></button>
+<button id="next" type="button" aria-label="Next song"><svg viewBox="0 0 24 24"><path d="M15.5 5H18v14h-2.5zM4 5v14l10.5-7z"/></svg></button>
+</div>
+</div>
+<div class="taste">
+<button class="button plain" id="more" type="button" aria-pressed="false">More like this</button>
+<button class="button plain" id="less" type="button">Not this one</button>
+</div>
+<p class="notice" id="notice" role="status"></p>
+</div>
+<div class="side">
+<div class="dial"><svg class="roda" viewBox="0 0 200 200" aria-hidden="true"><circle class="all" cx="100" cy="100" r="84"/><circle class="current" cx="100" cy="100" r="84"/></svg><p id="count"></p></div>
+<ol class="queue" id="queue"></ol>
+<form class="tell">
+<label for="note"><b>Tell Claude</b> <span id="marks">what to change</span></label>
+<textarea id="note" rows="2" maxlength="400" placeholder="Calmer, and something in Portuguese"></textarea>
+<button class="button">Change this mix</button>
+</form>
+<a class="outside" id="outside" rel="noopener">Open this list on YouTube</a>
+</div>
+</div>
+</section>
+<noscript><p>The player needs JavaScript.</p></noscript>
+</main>
+<footer class="foot">
+<div class="page">
+<p>sarau plays music through the YouTube embedded player. By using it you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Independent project, not affiliated with Anthropic or YouTube.</p>
+<ul>
+<li><a href="/privacy">Privacy</a></li>
+<li><a href="https://github.com/iziuqo/sarau">GitHub</a></li>
+<li><a href="https://github.com/iziuqo/sarau/issues">Get help</a></li>
+<li><a href="https://izaias.xyz">By Izaias Cavalcanti</a></li>
+</ul>
+</div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "sarau",
+  "displayName": "sarau",
+  "version": "1.0.0",
+  "description": "Describe the moment and get a link that plays songs to fit it, back to back. Steer it by talking.",
+  "author": { "name": "Izaias Cavalcanti", "url": "https://izaias.xyz" },
+  "homepage": "https://sarau.izaias.xyz",
+  "repository": "https://github.com/iziuqo/sarau",
+  "license": "MIT",
+  "keywords": ["music", "playlist", "songs", "mood", "party", "focus"]
+}

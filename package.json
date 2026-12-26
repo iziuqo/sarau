@@ -1,0 +1,12 @@
+{
+  "name": "sarau",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test",
+    "dev": "npx --yes serve@14.2.4 site"
+  }
+}
