@@ -47,7 +47,9 @@ an ID from memory.** Each one must come from one of these:
 
 Read the result title before you take its ID. It must name the right song and
 artist. Prefer official videos, official audio and lyric videos from the artist
-or label. Do not use covers, reactions, karaoke, live versions, film clips or
+or label. Uploads whose
+description starts "Provided to YouTube by" sometimes refuse to play outside
+YouTube, so use them last. Do not use covers, reactions, karaoke, live versions, film clips or
 full albums unless asked.
 
 If a song has no good result, replace it or leave it out. If web search is not

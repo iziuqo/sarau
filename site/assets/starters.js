@@ -46,7 +46,7 @@ export const STARTERS = [
       song("bEeaS6fuUoA", "Lovely Day", "Bill Withers"),
       song("KQetemT1sWc", "Here Comes the Sun", "The Beatles"),
       song("rjOhZZyn30k", "Put Your Records On", "Corinne Bailey Rae"),
-      song("m-v-LGOfaKo", "Banana Pancakes", "Jack Johnson"),
+      song("2GZwbKnjRyE", "Mas Que Nada", "Sérgio Mendes"),
       song("fd02pGJx0s0", "Sunrise", "Norah Jones"),
       song("69RdQFDuYPI", "Is This Love", "Bob Marley & The Wailers"),
       song("Y3ywicffOj4", "Dreams", "Fleetwood Mac"),

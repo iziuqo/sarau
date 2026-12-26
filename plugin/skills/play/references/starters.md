@@ -41,7 +41,7 @@ Slow Sunday breakfast. Soft voices, a window open.
 | `bEeaS6fuUoA` | Lovely Day | Bill Withers |
 | `KQetemT1sWc` | Here Comes the Sun | The Beatles |
 | `rjOhZZyn30k` | Put Your Records On | Corinne Bailey Rae |
-| `m-v-LGOfaKo` | Banana Pancakes | Jack Johnson |
+| `2GZwbKnjRyE` | Mas Que Nada | Sérgio Mendes |
 | `fd02pGJx0s0` | Sunrise | Norah Jones |
 | `69RdQFDuYPI` | Is This Love | Bob Marley & The Wailers |
 | `Y3ywicffOj4` | Dreams | Fleetwood Mac |
