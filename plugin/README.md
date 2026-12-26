@@ -60,6 +60,6 @@ You can also start it directly with `/sarau:play`.
 
 ## Support and security
 
-Open an issue at [github.com/iziuqo/sarau/issues](https://github.com/iziuqo/sarau/issues). Report security problems privately through the repository's **Security** tab.
+Open an issue at [github.com/iziuqo/sarau/issues](https://github.com/iziuqo/sarau/issues). For a security problem, open an issue that asks for a private contact and leave the details out.
 
 MIT licensed. sarau is an independent project, not affiliated with Anthropic or YouTube.
