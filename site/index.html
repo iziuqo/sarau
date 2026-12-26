@@ -60,11 +60,12 @@
 </div>
 
 <section class="page section" aria-labelledby="mix-name">
-<div class="mix">
+<div class="mix panel sky">
 <div>
+<div class="cover" id="mix-cover" aria-hidden="true"></div>
 <h2 id="mix-name">Night coding</h2>
 <blockquote id="mix-prompt">“I’m coding tonight. Mellow classic rock, nothing sleepy.”</blockquote>
-<a class="button" id="mix-link" href="/play">Play this mix</a>
+<a class="button" id="mix-link" href="/play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15L20 12z" fill="currentColor"/></svg>Play this mix</a>
 </div>
 <ol class="songs" id="mix-songs"></ol>
 </div>
@@ -76,12 +77,14 @@
 <h2>Not this one? Just say so.</h2>
 <p class="section-intro">A good host reads the room. Tell Claude what landed and what missed, and it rebuilds the mix around that. In the player, mark songs as you listen and send the whole note back to Claude in one press.</p>
 </div>
+<div class="panel sky">
 <ol class="chat" aria-label="Example conversation">
 <li class="you">Pool party. Families, lots of kids. Songs most people will like.</li>
 <li class="claude">Play <b>Pool party</b>. Bright and easy: O Sol, September, Three Little Birds.</li>
 <li class="you">I prefer more recent ones. And some the kids can sing.</li>
 <li class="claude">Play <b>Pool party, take two</b>. Newer hits, plus film songs they know by heart.</li>
 </ol>
+</div>
 </div>
 </section>
 
@@ -125,6 +128,29 @@
 <details><summary><h3>What does sarau mean?</h3></summary><p>In Brazil, a sarau is an evening gathering where a host brings people together around music, poetry and conversation. Say sa-ROW, to rhyme with “now”.</p></details>
 </div>
 </section>
+<section class="page section maker" id="maker">
+<h2>Made by Izaias Cavalcanti</h2>
+<p class="section-intro">Design engineer, product designer and UX researcher. He designed, built and launched sarau end to end, working with Claude. He’s available for remote work.</p>
+<div class="maker-links">
+<a class="button" href="https://izaias.xyz">See his portfolio</a>
+<a class="button plain" href="mailto:?subject=Someone%20our%20team%20should%20meet%3A%20Izaias%20Cavalcanti&body=Hi%2C%0A%0AI%20came%20across%20Izaias%20Cavalcanti%2C%20a%20design%20engineer%2C%20product%20designer%20and%20UX%20researcher.%20He%20takes%20products%20from%20idea%20to%20launch%2C%20and%20he%20is%20available%20for%20remote%20work.%0A%0APortfolio%3A%20https%3A//izaias.xyz%0AOne%20of%20his%20projects%3A%20https%3A//sarau.izaias.xyz%0A%0AWorth%20a%20conversation%3F">Refer him to your team</a>
+</div>
+</section>
+
+<section class="closing sky">
+<div class="page">
+<h2>What’s going on tonight?</h2>
+<a class="button" href="#moment">Describe it</a>
+</div>
+<svg class="roda" viewBox="0 0 1000 1000" aria-hidden="true">
+<circle cx="500" cy="500" r="470" pathLength="72" stroke-width="7" style="--t:240s"/>
+<circle cx="500" cy="500" r="405" pathLength="60" stroke-width="8.5" style="--t:200s"/>
+<circle cx="500" cy="500" r="340" pathLength="48" stroke-width="10" style="--t:170s"/>
+<circle cx="500" cy="500" r="275" pathLength="36" stroke-width="12" style="--t:140s"/>
+<circle cx="500" cy="500" r="210" pathLength="24" stroke-width="15" style="--t:110s"/>
+<circle cx="500" cy="500" r="145" pathLength="14" stroke-width="19" style="--t:90s"/>
+</svg>
+</section>
 <footer class="foot">
 <div class="page">
 <p>sarau plays music through the YouTube embedded player. By using it you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Independent project, not affiliated with Anthropic or YouTube.</p>
@@ -132,7 +158,8 @@
 <li><a href="/privacy">Privacy</a></li>
 <li><a href="https://github.com/iziuqo/sarau">GitHub</a></li>
 <li><a href="https://github.com/iziuqo/sarau/issues">Get help</a></li>
-<li><a href="https://izaias.xyz">By Izaias Cavalcanti</a></li>
+<li><a href="https://izaias.xyz">Made by Izaias Cavalcanti</a></li>
+<li><a href="/#maker">Refer him</a></li>
 </ul>
 </div>
 </footer>

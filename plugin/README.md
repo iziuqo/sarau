@@ -62,4 +62,8 @@ You can also start it directly with `/sarau:play`.
 
 Open an issue at [github.com/iziuqo/sarau/issues](https://github.com/iziuqo/sarau/issues). For a security problem, open an issue that asks for a private contact and leave the details out.
 
+## Made by
+
+[Izaias Cavalcanti](https://izaias.xyz), design engineer, product designer and UX researcher, available for remote work. Know a team he would fit? [Refer him](https://sarau.izaias.xyz/#maker).
+
 MIT licensed. sarau is an independent project, not affiliated with Anthropic or YouTube.

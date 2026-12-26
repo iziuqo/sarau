@@ -13,17 +13,22 @@ function showMood(index) {
   $("#mix-name").textContent = name;
   $("#mix-prompt").textContent = `“${prompt}”`;
   $("#mix-link").href = `/play${formatMix({ name, songs })}`;
-  $("#mix-songs").replaceChildren(...songs.slice(0, 5).map(songRow));
+  $("#mix-cover").replaceChildren(...songs.slice(0, 4).map(({ id }) => picture(id, 84, 84)));
+  $("#mix-songs").replaceChildren(...songs.slice(0, 6).map((song, i) => songRow(song, { name, songs: [...songs.slice(i), ...songs.slice(0, i)] })));
 }
 
-function songRow({ id, title, artist }) {
+const picture = (id, width, height) => Object.assign(new Image(width, height), { src: thumbnail(id), alt: "", loading: "lazy" });
+
+/** A song that opens the player with the mix starting there. */
+function songRow({ id, title, artist }, mix) {
   const row = document.createElement("li");
-  const picture = Object.assign(new Image(80, 45), { src: thumbnail(id), alt: "", loading: "lazy" });
+  const link = Object.assign(document.createElement("a"), { href: `/play${formatMix(mix)}` });
   const text = document.createElement("span");
   const strong = document.createElement("b");
   strong.textContent = title;
   text.append(strong, artist);
-  row.append(picture, text);
+  link.append(picture(id, 80, 45), text);
+  row.append(link);
   return row;
 }
 

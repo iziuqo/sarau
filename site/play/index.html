@@ -50,14 +50,16 @@
 </div>
 </div>
 <div class="taste">
-<button class="button plain" id="more" type="button" aria-pressed="false">More like this</button>
-<button class="button plain" id="less" type="button">Not this one</button>
+<button class="button plain" id="more" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20S4 15 4 9.5A4.5 4.5 0 0 1 12 6.7 4.5 4.5 0 0 1 20 9.5C20 15 12 20 12 20z"/></svg>More like this</button>
+<button class="button plain" id="less" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>Not this one</button>
 </div>
 <p class="notice" id="notice" role="status"></p>
 </div>
 <div class="side">
-<div class="dial"><svg class="roda" viewBox="0 0 200 200" aria-hidden="true"><circle class="all" cx="100" cy="100" r="84"/><circle class="current" cx="100" cy="100" r="84"/></svg><p id="count"></p></div>
+<section class="list" aria-label="Songs in this mix">
+<div class="dial"><svg class="roda" viewBox="0 0 200 200" aria-hidden="true"><circle class="all" cx="100" cy="100" r="84"/><circle class="current" cx="100" cy="100" r="84"/></svg><div><h3>In this mix</h3><p class="quiet" id="count"></p></div></div>
 <ol class="queue" id="queue"></ol>
+</section>
 <form class="tell">
 <label for="note"><b>Tell Claude</b> <span id="marks">what to change</span></label>
 <textarea id="note" rows="2" maxlength="400" placeholder="Calmer, and something in Portuguese"></textarea>
@@ -76,7 +78,8 @@
 <li><a href="/privacy">Privacy</a></li>
 <li><a href="https://github.com/iziuqo/sarau">GitHub</a></li>
 <li><a href="https://github.com/iziuqo/sarau/issues">Get help</a></li>
-<li><a href="https://izaias.xyz">By Izaias Cavalcanti</a></li>
+<li><a href="https://izaias.xyz">Made by Izaias Cavalcanti</a></li>
+<li><a href="/#maker">Refer him</a></li>
 </ul>
 </div>
 </footer>

@@ -15,7 +15,7 @@ main { flex: 1; padding-block: 8px 64px; }
 
 #mix-name { font-size: clamp(2rem, 5vw, 3.25rem); font-weight: 800; letter-spacing: -.035em; margin-bottom: 20px; }
 .room { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 32px; align-items: start; }
-.screen { width: 100%; aspect-ratio: 16 / 9; min-height: 200px; border-radius: 12px; overflow: hidden; background: #000; }
+.screen { box-shadow: 0 30px 70px -30px color-mix(in srgb, #000 75%, transparent); width: 100%; aspect-ratio: 16 / 9; min-height: 200px; border-radius: 16px; overflow: hidden; background: #000; }
 .screen iframe, .screen > div { display: block; width: 100%; height: 100%; border: 0; }
 
 .now { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin-top: 20px; }
@@ -30,15 +30,17 @@ main { flex: 1; padding-block: 8px 64px; }
 
 .taste { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
 .taste [aria-pressed="true"] { background: var(--ink); color: var(--ground); }
+.taste [aria-pressed="true"] svg { fill: currentColor; }
 .notice { min-height: 1.6em; margin-top: 12px; }
 .notice button { border: 0; background: none; padding: 0 4px; font-weight: 600; text-decoration: underline; }
 
 .side { display: grid; gap: 16px; }
-.dial { display: flex; align-items: center; gap: 16px; }
-.dial svg { width: 84px; rotate: -90deg; }
-.dial .all { stroke-width: 12; opacity: .6; }
+.list { border-radius: 24px; background: var(--raised); overflow: hidden; }
+.dial { display: flex; align-items: center; gap: 14px; padding: 16px 18px 12px; }
+.dial svg { width: 64px; flex: none; rotate: -90deg; }
+.dial .all { stroke-width: 14; opacity: .6; }
 .dial .current { stroke-width: 24; transition: stroke-dashoffset .6s; }
-.queue { list-style: none; margin: 0; padding: 6px; max-height: 372px; overflow-y: auto; border-radius: var(--radius); background: var(--raised); }
+.queue { list-style: none; margin: 0; padding: 0 8px 8px; max-height: 340px; overflow-y: auto; scrollbar-width: thin; }
 .queue button { width: 100%; display: grid; grid-template-columns: 64px 1fr; gap: 12px; align-items: center; padding: 8px; border: 0; border-radius: 14px; background: none; text-align: left; line-height: 1.3; }
 .queue button:hover { background: color-mix(in srgb, var(--ink) 8%, transparent); }
 .queue [aria-current="true"] { background: color-mix(in srgb, var(--ink) 15%, transparent); }

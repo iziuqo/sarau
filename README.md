@@ -47,4 +47,8 @@ Vercel publishes `site/` on every push to `main`. To release the plugin, raise `
 - No tracking and no accounts.
 - Every video ID is matched to its title in search results, never written from memory.
 
+## Made by
+
+[Izaias Cavalcanti](https://izaias.xyz), design engineer, product designer and UX researcher, available for remote work. Know a team he would fit? [Refer him](https://sarau.izaias.xyz/#maker).
+
 MIT licensed. The [Funnel](site/assets/fonts/OFL.txt) typefaces use the SIL Open Font License. Not affiliated with Anthropic or YouTube.
